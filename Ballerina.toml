@@ -1,0 +1,3 @@
+[workspace]
+title = "Hr-Agent-Demo"
+packages = ["hr_agent_demo"]
