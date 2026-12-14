@@ -7,3 +7,4 @@ title = "Hr-Agent-Demo"
 
 [build-options]
 sticky = true
+observabilityIncluded = true
